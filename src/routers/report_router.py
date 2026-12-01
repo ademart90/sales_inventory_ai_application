@@ -34,7 +34,7 @@ def latest_summary():
         )
     try:
         with open(sales_summary_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
+            data = json.load(f, parse_constant=lambda _: None)
     except json.JSONDecodeError as e:
         raise HTTPException(status_code=500, detail=f'sales_summary.json is not valid JSON: {e}')
 

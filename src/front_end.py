@@ -31,7 +31,7 @@ def _fetch_live_summary() -> dict:
 
 def _read_json_file() -> tuple[dict, float]:
     with open(SALES_JSON_PATH, "r", encoding="utf-8") as f:
-        data = json.load(f)
+        data = json.load(f, parse_constant=lambda _:None)
     return data, os.path.getmtime(SALES_JSON_PATH)
 
 
