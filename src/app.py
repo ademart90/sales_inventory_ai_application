@@ -15,7 +15,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-FASTAPI_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000")
+FASTAPI_URL = os.getenv("BACKEND_URL", "https://sales-inventory-ai-application-backend.onrender.com")
 
 API_ROUTES = {
     "upload": "/upload data",  # POST (multipart/form-data)
