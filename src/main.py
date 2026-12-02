@@ -6,6 +6,13 @@ from src.pipelines.sales_pipeline import sales_ingestion_pipeline
 from src.pipelines.inventory_pipeline import inventory_ingestion_pipeline
 import os
 from src.dbase import etl
+import sys
+from pathlib import Path
+
+# Add the project root directory to Python's search path
+root_dir = Path(__file__).resolve().parent.parent
+if str(root_dir) not in sys.path:
+    sys.path.insert(0, str(root_dir))
 
 etl()
 
