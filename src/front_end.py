@@ -5,7 +5,7 @@ from datetime import datetime, date, timedelta
 import requests
 import streamlit as st
 
-FASTAPI_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000").rstrip("/")
+FASTAPI_URL = os.getenv("BACKEND_URL", "https://sales-inventory-ai-application-backend.onrender.com").rstrip("/")
 # Read-only route that returns the latest saved summary (no upload needed).
 # Keeps your existing `report_router` variable name; SUMMARY_ROUTE also works.
 _route = os.getenv("report_router") or os.getenv("SUMMARY_ROUTE") or "/latest_summary"
